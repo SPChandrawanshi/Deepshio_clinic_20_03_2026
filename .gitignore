@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.idea/
+.vscode/
+build/
+coverage/
+package-lock.json
+missing_icons_report.txt
+missing_imports_report.txt
+find_missing_icons.py
+find_missing_imports.py
+repair_imports.py
+verify_imports.py
+temp_docs/
